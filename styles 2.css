@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+
+:root {
+    --vermelho-principal: #b30000;
+    --vermelho-claro: #c10000;
+    --branco: #ffffff;
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--branco);
+    color: #000;
+}
+
+header {
+    background-color: var(--vermelho-principal);
+    color: var(--branco);
+}
+
+section {
+    padding-bottom: 5rem;
+}
+
+.nav-link {
+    color: var(--branco);
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+.inicio-fundo {
+    background-color: #000;
+    border-radius: 40px;
+    width: 100%;
+    padding: 40px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--branco);
+}
+
+.img-inicio {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.botao-inicio,
+.btn-primary {
+    background-color: var(--vermelho-principal);
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    color: var(--branco);
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--vermelho-claro);
+}
+
+.display-4 {
+    text-shadow: -3px 3px var(--vermelho-principal);
+    color: var(--vermelho-principal);
+}
+
+h2 {
+    font-family: 'Lemon', serif;
+    font-size: 2.5em;
+    font-style: normal;
+    color: var(--vermelho-principal);
+}
+
+#galeria {
+    background-color: #f4f4f4;
+}
+
+.fundo-galeria {
+    background-color: var(--vermelho-principal);
+    padding: 2rem;
+    border-radius: 15px;
+    color: var(--branco);
+}
+
+#contato {
+    background-color: #000;
+    padding: 4rem 0;
+    color: var(--branco);
+}
+
+.formulario {
+    background-color: var(--vermelho-principal);
+    padding: 2rem;
+    border-radius: 10px;
+    color: var(--branco);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+}
+
+.formulario button {
+    background-color: var(--branco);
+    color: var(--vermelho-principal);
+    border: none;
+    font-weight: bold;
+}
+
+.formulario button:hover {
+    background-color: #e0e0e0;
+}
+
+.form-control {
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #ccc;
+}
+
+.menu-acessibilidade {
+    position: fixed;
+    top: 2rem;
+    right: 20px;
+    z-index: 1000;
+}
+
+.rotacao-botao {
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+
+.opcoes-acessibilidade {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.opcoes-acessibilidade button {
+    margin-bottom: 5px;
+}
+
+.apresenta-lista {
+    display: none;
+}
+
